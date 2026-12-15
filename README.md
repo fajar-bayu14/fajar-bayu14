@@ -1,16 +1,21 @@
-## Hi there 👋
+### 👋 Hello, I'm Fajar Bayu
 
-<!--
-**fajar-bayu14/fajar-bayu14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Saya tertarik di dunia teknologi dan pengembangan sistem. Fokus utama saya adalah **System Design Architecture** dan **Full-Stack Web Development**, serta memiliki keahlian di bidang **Hardware & Laptop Repair** dari Indonesia.
 
-Here are some ideas to get you started:
+### 🏅 Main Skills:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=php,laravel,vue,mysql,docker,linux,git" />
+  </a>
+</p>
+
+Saat ini saya sedang mempelajari desain sistem lebih dalam untuk meningkatkan keamanan dan performa website.
+
+### 💻 My Favorite IDE & OS:
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=vscode,ubuntu,arch" />
+  </a>
+</p>
