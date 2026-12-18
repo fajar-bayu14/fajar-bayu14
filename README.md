@@ -6,7 +6,7 @@ Saya tertarik di dunia teknologi dan pengembangan sistem. Fokus utama saya adala
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=php,laravel,vue,mysql,docker,linux,git" />
+    <img src="https://skillicons.dev/icons?i=php,laravel,vue,mysql,docker,linux,git,postman,powershell,cloudflare" />
   </a>
 </p>
 
